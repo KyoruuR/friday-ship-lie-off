@@ -7,6 +7,7 @@ library only, no network, no input.
 import os
 
 LINE = "Rolling back is one click, I checked in March, so shipping at 4:59 on a Friday is basically the same as shipping Tuesday morning."
+# 129 characters: the rollback was verified once, in March, and never since.
 
 
 def main() -> None:
